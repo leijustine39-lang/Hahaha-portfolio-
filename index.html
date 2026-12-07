@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- EDIT: the name shown on the browser tab -->
+<title>My Portfolio</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <!-- EDIT: your name or initials -->
+  <span class="logo">My Portfolio</span>
+  <button class="menu-button" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header>
+  <!-- EDIT PHOTO: put your picture inside the img folder,
+       then name it profile.jpg (or change the name inside src="") -->
+  <img class="profile" src="img/profile.jpg" alt="My photo">
+
+  <!-- EDIT: your name and short title -->
+  <h1>Your Name</h1>
+  <p>Student | Your Course or Strand</p>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <!-- EDIT: write 2 to 3 sentences about yourself -->
+  <p>Hi! I am ___. I like ___. My goal is ___.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <!-- EDIT: add or remove <li> lines -->
+  <ul style="padding-left: 20px;">
+    <li>Skill 1</li>
+    <li>Skill 2</li>
+    <li>Skill 3</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="grid">
+
+    <!-- PROJECT 1: to add a project, copy everything from
+         <div class="card"> to </div> and paste it below -->
+    <div class="card">
+      <!-- EDIT PHOTO -->
+      <img src="img/project1.jpg" alt="Project 1 picture">
+      <h3>Project Title</h3>
+      <p>What is this project about?</p>
+    </div>
+
+    <!-- PROJECT 2 -->
+    <div class="card">
+      <!-- EDIT PHOTO -->
+      <img src="img/project2.jpg" alt="Project 2 picture">
+      <h3>Project Title</h3>
+      <p>What is this project about?</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <!-- EDIT: only share contact info you are okay with others seeing -->
+  <p>Email: yourname@example.com</p>
+</section>
+
+<footer>
+  <!-- EDIT: your name -->
+  <p>Made by Your Name</p>
+</footer>
+
+<!-- OPTIONAL: videos and music go in the media folder, for example:
+     <video src="media/my-video.mp4" controls></video>
+     <audio src="media/my-song.mp3" controls></audio> -->
+
+<script src="js/script.js"></script>
+</body>
+</html>
